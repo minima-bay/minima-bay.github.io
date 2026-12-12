@@ -144,7 +144,9 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
   /* On a phone, the app first and the downloads under it, as on mininotes.org. */
   .hero .wrap > div { display: contents; }
   .hero figure.phone { order: 1; margin: 4px auto 32px; }
-  .hero .choices, .hero p.small { order: 2; }
+  /* Every line under the buttons goes with them, the install steps (a div) included, so nothing sits between the
+     words and the phone. */
+  .hero .choices, .hero .small { order: 2; }
   .grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
   .grid.claims { grid-template-columns: 1fr; }
   .card { padding: 16px; }
