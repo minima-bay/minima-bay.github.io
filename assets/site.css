@@ -39,6 +39,9 @@ header.bar.away { transform: translateY(-100%); }
 .bar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; flex-wrap: wrap; }
 .brand { display: flex; align-items: center; gap: 10px; color: var(--on-ground); text-decoration: none; font-weight: 700; font-size: 19px; }
 .brand img { width: 32px; height: 32px; border-radius: 7px; }
+/* The slogan under the name (D158; founder, 2026-12-12: "add the slogan"). */
+.brand span { display: flex; flex-direction: column; line-height: 1.15; }
+.brand small { font-size: 13px; font-weight: 500; opacity: .8; }
 .bar nav { display: flex; gap: 18px; flex-wrap: wrap; }
 .bar nav a { color: var(--on-ground); text-decoration: none; opacity: .88; font-size: 15px; }
 .bar nav a:hover { opacity: 1; text-decoration: underline; }
