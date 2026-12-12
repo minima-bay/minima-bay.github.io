@@ -148,6 +148,9 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
   .grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
   .grid.claims { grid-template-columns: 1fr; }
   .card { padding: 16px; }
+  /* On a phone the name and the menu take two lines: room above and under them, the phone's own top edge included
+     (D158; the founder, 2026-12-12: "the name and logo Minima Bay is too high, it touches the top of the screen"). */
+  .bar .wrap { padding-top: calc(16px + env(safe-area-inset-top, 0px)); padding-bottom: 12px; row-gap: 10px; }
   .bar nav { gap: 14px; }
 }
 @media (max-width: 420px) { .choices { grid-template-columns: 1fr; } }
