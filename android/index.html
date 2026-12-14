@@ -31,10 +31,9 @@
       <h2 style="font-size:18px;margin-top:28px">Then</h2>
       <ol>
         <li>Open the downloaded file and allow installing from your browser if Android asks.</li>
-        <li>Have a Minima node app on your phone: <b>Minima Core</b> from the Play Store, or PandaBear or BlackBear.</li>
-        <li>Open Minima Bay, then in your node app's Apps, switch Minima Bay on (and Admin, to sign). With more than one node
-          app, choose yours in Minima Bay's Settings, Your node app.</li>
-        <li>Pour test assets from The Faucet, and try The Rapids.</li>
+        <li>Open Minima Bay. It sets itself up and connects to the Minima network by itself.</li>
+        <li>Write down your 24 words on paper. They are the only way back into your wallet.</li>
+        <li>Open The Faucet, press Pour for test assets, and try The Rapids.</li>
       </ol>
       <p><a href="../">Back to minimabay.org</a></p>
     </main>
@@ -43,7 +42,7 @@
          download starts at once (as Mininotes' page does). */
       fetch("https://api.github.com/repos/minima-bay/the-bay/releases?per_page=10").then(function (r) { return r.json(); }).then(function (rs) {
         for (var i = 0; i < rs.length; i++) {
-          if (rs[i].draft) continue;
+          if (rs[i].draft || rs[i].prerelease) continue;
           var f = (rs[i].assets || []).filter(function (a) { return /^(MinimaBay|TheBay)-[0-9.]+\.apk$/.test(a.name); })[0];
           if (f) {
             document.getElementById("say").textContent = "Minima Bay " + rs[i].tag_name.replace(/^v/, "") + ": the download starts now.";
